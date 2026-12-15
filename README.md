@@ -39,8 +39,10 @@
 
 Команды запускаются из корня репозитория:
 
-1. **Напечатать детали.** Установить [text-to-cad](https://github.com/earthtojake/text-to-cad/blob/main/docs/install.md)
-   и запустить `cad run v2/modeling/print_stl.py`. Готовые STL появятся в `v2/modeling/stl/`.
+1. **Напечатать детали.** Готовые STL — в [Releases](https://github.com/greadr71/knopych/releases)
+   (тег `v2-stl-1`), уже в ориентации под слайсер. Свои STL под правки в модели:
+   установить [text-to-cad](https://github.com/earthtojake/text-to-cad/blob/main/docs/install.md)
+   и запустить `cad run v2/modeling/print_stl.py` — файлы появятся в `v2/modeling/stl/`.
    [Замеры ниши и посадка](v2/modeling/NICHE.md).
 2. **Спаять и собрать панель.** Припаять провода кнопок и энкодера к плате по
    [распиновке v2](v2/docs/pins.md), соединить землю ([железо](docs/hardware.md) —
